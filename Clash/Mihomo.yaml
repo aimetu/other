@@ -1,4 +1,4 @@
-# 2026.11.18
+# 2026.12.01
 # 官网：https://wiki.metacubex.one
 # 示例：https://github.com/MetaCubeX/mihomo/blob/Alpha/docs/config.yaml
 
@@ -315,7 +315,7 @@ hosts:
   "alpha.mihomo.dev": "::1"
   "talk.google.com": 108.177.125.188
   "mtalk.google.com": 108.177.125.188
-  "my.router": router.local # 只允许配置一个别名
+  "apple.com": apple.com.cn # 只允许配置一个别名
   "*.home.arpa": lan # lan 为特别字段，将加入本地所有网卡的地址
 
 #💡 内置 sniffer 域名嗅探器，通过读取握手包内的域名字段，将 ip 还原成域名，有效解决 mapping 机制的短板
